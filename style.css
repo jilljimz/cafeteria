@@ -1,0 +1,204 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-image: url(background\ food\ display.jpg);
+   background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overscroll-behavior: none;
+}
+
+#container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+#vegetable {
+  display: flex;
+  flex-direction: column;   /* STACKS title on top */
+  align-items: center;
+  margin-top: 5px;
+}
+
+.veg-title {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.veg-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.veg-columns {
+  display: flex;
+  gap: 20px;
+}
+.vl {
+  width: 7px;
+  height: 520px;
+  background-color: black;
+  margin: 0 10px;
+}
+#parfait-area {
+  position: relative;
+  width: 400px;
+  height: 600px;          /* extra space for toppings */
+  /*border: 2px dashed #ccc;*/
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;  /* base sits at bottom */
+}
+.label{
+  font-style: bold;
+  font-size: xx-large;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+#parfait-base {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.border_toppings{
+    border: 2px solid #0f0f0f;
+    border-radius: 8px; 
+    background: #f7dec1;
+    margin-top: 10px;
+    padding-top: 10px;
+}
+.border_toppings:hover{
+  background-color: #68f492;
+}
+
+.topping {
+  width: 100px;
+  height: 100px;
+  cursor: grab;
+  margin: 5px;
+  object-fit: contain;
+  
+}
+
+.draggable {
+  position: absolute;
+  cursor: grab;
+}
+#bringForwardBtn{
+  margin-top: 15px;
+  margin-right: 15px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ef476f;
+  color: white;
+}
+#sendBackwardBtn{
+  margin-top: 15px;
+  margin-right: 15px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ef476f;
+  color: white;
+}
+#resetBtn {
+  margin-top: 15px;
+  margin-right: 15px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ef476f;
+  color: white;
+}
+
+#resetBtn:hover {
+  opacity: 0.85;
+}
+#undoBtn {
+  margin-top: 15px;
+  margin-right: 15px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ffd166;
+}
+
+#undoBtn:hover {
+  opacity: 0.85;
+}
+
+#rotateSlider {
+  width: 200px;
+  cursor: pointer;
+}
+#sizeSlider {
+  width: 200px;
+  cursor: pointer;
+}
+#deleteBtn {
+  margin-top: 15px;
+  margin-right: 15px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #118ab2;
+  color: white;
+}
+#finishBtn1{
+   margin-top: 15px;
+  margin-right: 15px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #68f492;
+  color: rgb(14, 14, 14);
+}
+
+#deleteBtn:hover {
+  opacity: 0.85;
+}
+#fruits {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.fruit-title {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.fruit-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.fruit-columns {
+  display: flex;
+  gap: 20px;
+}
+
+.toppings {
+  display: flex;
+  flex-direction: column;
+}
